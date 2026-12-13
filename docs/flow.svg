@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc">
+<title id="title">SIGLENT 示波器工作台流程图</title>
+<desc id="desc">SDS1000X HD 系列 · 实机联调 SDS1204X HD。从仪器连接到数据读取和操作读回。脚本可复用 SCPI 驱动，读回状态并将波形导出为 JSON。</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1">
+    <stop stop-color="#182c40"/>
+    <stop offset="1" stop-color="#0c1728"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M0 30 V0 H30" fill="none" stroke="#7894a4" stroke-opacity=".11"/>
+  </pattern>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#6ce0c4"/>
+  </marker>
+  <marker id="arrow-return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#8ea2b6"/>
+  </marker>
+</defs>
+<rect width="1320" height="820" rx="22" fill="url(#background)"/>
+<rect x="1018" y="30" width="246" height="109" rx="12" fill="url(#grid)"/>
+<path d="M1047 80 C1066 80 1072 52 1090 52 S1111 110 1132 110 1150 52 1171 52 1189 110 1210 110 1230 80 1261 80" fill="none" stroke="#6ce0c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="56" y="81" font-size="43" font-weight="750" fill="#f4fbff">SIGLENT 示波器工作台</text>
+  <text x="57" y="123" font-size="22" font-weight="400" fill="#bdcddd">SDS1000X HD 系列 · 实机联调 SDS1204X HD</text>
+  <rect x="56" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="80" y="223" font-size="27" font-weight="700" fill="#f2fafc">示波器</text>
+<text x="80" y="259" font-size="20" font-weight="400" fill="#c8d7e1">模拟输入与采集记录</text>
+<text x="80" y="292" font-size="19" font-weight="620" fill="#6ce0c4">SDS1000X HD</text>
+<rect x="483" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="507" y="223" font-size="27" font-weight="700" fill="#f2fafc">有线 LAN</text>
+<text x="507" y="259" font-size="20" font-weight="400" fill="#c8d7e1">IPv4 · SCPI TCP 5025</text>
+<text x="507" y="292" font-size="19" font-weight="620" fill="#6ce0c4">同网段 TCP</text>
+<rect x="910" y="174" width="354" height="152" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="934" y="223" font-size="27" font-weight="700" fill="#f2fafc">Windows 工作台</text>
+<text x="934" y="259" font-size="20" font-weight="400" fill="#c8d7e1">Qt 界面 · 后台采集线程</text>
+<text x="934" y="292" font-size="19" font-weight="620" fill="#6ce0c4">*IDN? 校验型号</text>
+<path d="M423 240 H470" stroke="#6ce0c4" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M470 263 H423" stroke="#8ea2b6" stroke-width="2" marker-end="url(#arrow-return)"/>
+<path d="M850 240 H897" stroke="#6ce0c4" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M897 263 H850" stroke="#8ea2b6" stroke-width="2" marker-end="url(#arrow-return)"/>
+  <rect x="56" y="370" width="600" height="336" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="82" y="414" font-size="29" font-weight="700" fill="#6ce0c4">波形读取</text>
+<path d="M95 463 V650" fill="none" stroke="#6ce0c4" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="95" cy="468" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="123" y="471" font-size="23" font-weight="650" fill="#f0f7f8">选中通道</text>
+<text x="123" y="501" font-size="20" font-weight="400" fill="#c8d7e1">读取通道开关与采集状态</text>
+<circle cx="95" cy="557" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="123" y="560" font-size="23" font-weight="650" fill="#f0f7f8">获取采样块</text>
+<text x="123" y="590" font-size="20" font-weight="400" fill="#c8d7e1">读取波形描述及二进制样点</text>
+<circle cx="95" cy="646" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="123" y="649" font-size="23" font-weight="650" fill="#f0f7f8">换算与显示</text>
+<text x="123" y="679" font-size="20" font-weight="400" fill="#c8d7e1">按标定参数还原时间与幅度</text>
+  <rect x="664" y="370" width="600" height="336" rx="14" fill="#152739" stroke="#334d61"/>
+<text x="690" y="414" font-size="29" font-weight="700" fill="#6ce0c4">参数控制</text>
+<path d="M703 463 V650" fill="none" stroke="#6ce0c4" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="703" cy="468" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="731" y="471" font-size="23" font-weight="650" fill="#f0f7f8">提交设置</text>
+<text x="731" y="501" font-size="20" font-weight="400" fill="#c8d7e1">通道、时基、档位和触发</text>
+<circle cx="703" cy="557" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="731" y="560" font-size="23" font-weight="650" fill="#f0f7f8">串行发送 SCPI</text>
+<text x="731" y="590" font-size="20" font-weight="400" fill="#c8d7e1">后台依次处理设置请求</text>
+<circle cx="703" cy="646" r="8" fill="#162739" stroke="#6ce0c4" stroke-width="3"/>
+<text x="731" y="649" font-size="23" font-weight="650" fill="#f0f7f8">读回确认</text>
+<text x="731" y="679" font-size="20" font-weight="400" fill="#c8d7e1">以仪器实际采用的设置刷新界面</text>
+  <rect x="56" y="731" width="1208" height="55" rx="9" fill="#1b2f41" stroke="#334d61"/>
+  <text x="77" y="767" font-size="20" font-weight="650" fill="#6ce0c4">命令行与 Python</text>
+  <text x="290" y="767" font-size="19" font-weight="400" fill="#c8d7e1">脚本可复用 SCPI 驱动，读回状态并将波形导出为 JSON。</text>
+</g>
+</svg>

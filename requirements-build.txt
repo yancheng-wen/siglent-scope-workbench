@@ -1,0 +1,7 @@
+-r requirements.txt
+pyinstaller==6.20.0
+pyinstaller-hooks-contrib==2026.5
+altgraph==0.17.4
+packaging==25.0
+pefile==2023.2.7
+pywin32-ctypes==0.2.3
