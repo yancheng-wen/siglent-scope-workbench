@@ -2,7 +2,7 @@
 
 在 Windows 上通过有线局域网读取鼎阳 SDS1000X HD 系列示波器的波形，设置通道、时基、垂直档位和触发，并在写入后读取实际设置。实机联调型号为 **SDS1204X HD**。程序还识别同系列的 SDS1102X HD、SDS1104X HD 和 SDS1202X HD。
 
-**[下载 Windows x64 便携包](https://github.com/scnlsjdnaonvwl/siglent-scope-workbench/releases/latest/download/ScopeWorkbench-Windows-x64.zip)** · [版本与校验值](https://github.com/scnlsjdnaonvwl/siglent-scope-workbench/releases) · [博客介绍](https://scnlsjdnaonvwl.github.io/projects/siglent-scope-workbench.html)
+**[下载 Windows x64 便携包](https://github.com/yancheng-wen/siglent-scope-workbench/releases/latest/download/ScopeWorkbench-Windows-x64.zip)** · [版本与校验值](https://github.com/yancheng-wen/siglent-scope-workbench/releases) · [博客介绍](https://yancheng-wen.github.io/projects/siglent-scope-workbench.html)
 
 解压完整 ZIP，双击其中的 **ScopeWorkbench.exe**。系统为 Windows x64，便携包自带 Python 和 Qt 运行组件。
 
@@ -46,7 +46,7 @@ python scope_cli.py --ip 192.0.2.10 capture --channel 1 --wait 3 --out .\frame.j
 
 波形文件包含时间坐标、采样值、单位和抽点步长。使用新文件名。也可从 Python 导入 **siglent_scope.connect_scope** 和 **siglent_scope.acquire_waveform**，用 **contextlib.closing** 管理连接。读取的是示波器现有采集帧。联调时要等仪器在新设置下得到一帧，再比较读数。
 
-可与 [DG4062 信号发生器控制](https://github.com/scnlsjdnaonvwl/rigol-dg4062-control) 配合。通过 BNC 线把信号发生器的输出接到示波器输入，匹配仪器端的幅度和负载设置，再比较信号源读回与采集结果。
+可与 [DG4062 信号发生器控制](https://github.com/yancheng-wen/rigol-dg4062-control) 配合。通过 BNC 线把信号发生器的输出接到示波器输入，匹配仪器端的幅度和负载设置，再比较信号源读回与采集结果。
 
 ## 构建与许可
 
