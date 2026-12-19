@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="820" viewBox="0 0 1320 820" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, sans-serif">
+<title id="title">SIGLENT Oscilloscope Workbench Flowchart</title>
+<desc id="desc">SDS1000X HD Series · Real-time integration with SDS1204X HD. Connecting the instrument to for data reading and playback.scripts can reuse SCPI commands. Reading data back and exporting waveforms in JSON format.</desc>
+<defs>
+  <linearGradient id="background" x2="1" y2="1">
+    <stop stop-color="#e9f1fa"/>
+    <stop offset="1" stop-color="#f5f8fc"/>
+  </linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+    <path d="M0 30 V0 H30" fill="none" stroke="#7894a4" stroke-opacity=".11"/>
+  </pattern>
+  <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#007460"/>
+  </marker>
+  <marker id="arrow-return" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+    <path d="M0 0 L6 3 L0 6 Z" fill="#354e68"/>
+  </marker>
+</defs>
+<rect width="1320" height="820" rx="22" fill="url(#background)"/>
+<rect x="1018" y="30" width="246" height="109" rx="12" fill="url(#grid)"/>
+<path d="M1047 80 C1066 80 1072 52 1090 52 S1111 110 1132 110 1150 52 1171 52 1189 110 1210 110 1230 80 1261 80" fill="none" stroke="#007460" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <text x="56" y="81" font-size="43" font-weight="750" fill="#112e49">SIGLENT Scope Workbench</text>
+  <text x="57" y="123" font-size="22" font-weight="400" fill="#354e68">SDS1000X HD series · Tested with the SDS1204X HD</text>
+  <rect x="56" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="80" y="223" font-size="27" font-weight="700" fill="#112e49">Oscilloscope</text>
+<text x="80" y="259" font-size="20" font-weight="400" fill="#354e68">Analog inputs and traces</text>
+<text x="80" y="292" font-size="19" font-weight="620" fill="#007460">SDS1000X HD</text>
+<rect x="483" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="507" y="223" font-size="27" font-weight="700" fill="#112e49">Wired LAN</text>
+<text x="507" y="259" font-size="20" font-weight="400" fill="#354e68">IPv4 · SCPI on TCP port 5025</text>
+<text x="507" y="292" font-size="19" font-weight="620" fill="#007460">Same subnet</text>
+<rect x="910" y="174" width="354" height="152" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="934" y="223" font-size="27" font-weight="700" fill="#112e49">Windows app</text>
+<text x="934" y="259" font-size="20" font-weight="400" fill="#354e68">Qt UI · Capture thread</text>
+<text x="934" y="292" font-size="19" font-weight="620" fill="#007460">Check model via *IDN?</text>
+<path d="M423 240 H470" stroke="#007460" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M470 263 H423" stroke="#354e68" stroke-width="2" marker-end="url(#arrow-return)"/>
+<path d="M850 240 H897" stroke="#007460" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M897 263 H850" stroke="#354e68" stroke-width="2" marker-end="url(#arrow-return)"/>
+  <rect x="56" y="370" width="600" height="336" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="82" y="414" font-size="29" font-weight="700" fill="#007460">Waveform readout</text>
+<path d="M95 463 V650" fill="none" stroke="#007460" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="95" cy="468" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="123" y="471" font-size="23" font-weight="650" fill="#112e49">Select a channel</text>
+<text x="123" y="501" font-size="20" font-weight="400" fill="#354e68">Check channel and acquisition status.</text>
+<circle cx="95" cy="557" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="123" y="560" font-size="23" font-weight="650" fill="#112e49">Read a sample block</text>
+<text x="123" y="590" font-size="20" font-weight="400" fill="#354e68">Fetch the descriptor and binary samples.</text>
+<circle cx="95" cy="646" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="123" y="649" font-size="23" font-weight="650" fill="#112e49">Scale and plot</text>
+<text x="123" y="679" font-size="20" font-weight="400" fill="#354e68">Apply time and amplitude calibration.</text>
+  <rect x="664" y="370" width="600" height="336" rx="14" fill="#f5f8fc" stroke="#99b4ce"/>
+<text x="690" y="414" font-size="29" font-weight="700" fill="#007460">Instrument settings</text>
+<path d="M703 463 V650" fill="none" stroke="#007460" stroke-opacity=".42" stroke-width="2"/>
+<circle cx="703" cy="468" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="731" y="471" font-size="23" font-weight="650" fill="#112e49">Edit settings</text>
+<text x="731" y="501" font-size="20" font-weight="400" fill="#354e68">Set channel, timebase, scale and trigger.</text>
+<circle cx="703" cy="557" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="731" y="560" font-size="23" font-weight="650" fill="#112e49">Send SCPI commands</text>
+<text x="731" y="590" font-size="20" font-weight="400" fill="#354e68">A worker processes requests in order.</text>
+<circle cx="703" cy="646" r="8" fill="#ffffff" stroke="#007460" stroke-width="3"/>
+<text x="731" y="649" font-size="23" font-weight="650" fill="#112e49">Verify by readback</text>
+<text x="731" y="679" font-size="20" font-weight="400" fill="#354e68">Update the UI with the actual settings.</text>
+  <rect x="56" y="731" width="1208" height="55" rx="9" fill="#ffffff" stroke="#99b4ce"/>
+  <text x="77" y="767" font-size="20" font-weight="650" fill="#007460">CLI and Python</text>
+  <text x="290" y="767" font-size="19" font-weight="400" fill="#354e68">Scripts use the SCPI driver to read status and export waveforms as JSON.</text>
+</g>
+</svg>
